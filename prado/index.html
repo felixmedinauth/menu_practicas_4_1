@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head> <!-- Inicia los metadatos -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu Actividades</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<!-- termina los metadatos -->
+<body>
+    <header>
+    <h1> Menu de Aplicaciones de Web Praticas</h1>
+
+    </header>
+<!--inicia tarjeta del alumno -->
+<div class="alumno-card">
+  <img src="assets/images/Carlos.jfif" alt="Foto del Alumno">
+  <h2>Felix Medina Carlos Abdiel </h2>
+  <p>DS4-2 Aplicaciones Web</p>
+  <div class="dropdown">
+    <button class="dropbtn" onclick="ocultarLista()">Selecciona un mes</button>
+  
+  </div>
+
+  <div class="dropdown-content mes">
+ <button class="dropbtn" onclick="mostrartareas('septiembre')">Septiembre</button>
+ <button class="dropbtn" onclick="mostrartareas('octubre')">Octubre</button>
+ <button class="dropbtn" onclick="mostrartareas('noviembre')">Noviembre</button>
+
+
+  </div>
+  <ul id="lista-tareas" class="tareas oculto"></ul>
+   
+</div>
+
+<!-- Termina Tarjeta del Alumno-->
+
+<!-- Area de retroalimentacion-->
+<div class="retro-container">
+    <label for="comentario">Tu comentario:</label>
+ <textarea id="comentario" rows="4" cols="50" placeholder="Escribe tu comentario aquí..."></textarea>
+</div>
+<div class="boton-container">
+ <button onclick="mostrarmensaje()">Enviar retroalimentacion</button>
+</div>
+</div>
+
+<footer> <!--Alt - 0169 para copyright-->
+<p>© 2025 Menu Clase- Felix Medina Carlos Abdiel</p>
+</footer>
+<script src="js/script.js"></script>
+</body>
+</html>
